@@ -1,0 +1,24 @@
+# Core agent framework
+openai-agents[mongodb]
+python-dotenv
+pydantic
+
+# HTTP calls (Serper web search + Duffel flights)
+httpx
+
+# RAG (same stack as ShieldBot)
+langchain
+langchain-openai
+langchain-chroma
+langchain-community
+langchain-text-splitters
+pypdf
+
+# UI + itinerary PDF
+streamlit
+fpdf2
+
+# Notebooks for experiments
+ipykernel
+
+pymongo

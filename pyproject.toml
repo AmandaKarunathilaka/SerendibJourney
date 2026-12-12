@@ -1,0 +1,32 @@
+[project]
+name = "serendib-journey"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Amanda Karunathilaka", email = "amandakarunathilaka111@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fpdf2>=2.9.0",
+    "httpx>=0.29.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.6.0",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.9",
+    "langchain-text-splitters>=1.2.0",
+    "openai-agents[mongodb]>=0.27.0",
+    "pydantic>=2.14.4",
+    "pymongo>=4.20.3",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+serendib-journey = "serendib_journey:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
