@@ -15,10 +15,11 @@ langchain-text-splitters
 pypdf
 
 # UI + itinerary PDF
-streamlit
+gradio
 fpdf2
 
 # Notebooks for experiments
 ipykernel
 
 pymongo
+tzdata
